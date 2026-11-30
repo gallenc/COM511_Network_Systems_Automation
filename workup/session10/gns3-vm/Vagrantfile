@@ -34,9 +34,6 @@ Vagrant.configure("2") do |config|
   # provision gns3 using external file
   config.vm.provision "shell", path: "provisioning.sh"
   
-  # reboot the VM after provisioning
-  config.vm.provision "reboot", type: "shell", inline: "sudo reboot", reboot: true
-
   # provision ansible locally on gns3 server
   # install ansible from apt
   # see https://www.cherryservers.com/blog/install-ansible-ubuntu-24-04
@@ -47,5 +44,9 @@ Vagrant.configure("2") do |config|
      apt-get install ansible -y
      ansible --version
   SHELL
+  
+  # reboot the VM after provisioning
+  config.vm.provision "reboot", type: "shell", inline: "sudo reboot", reboot: true
+
 
 end
