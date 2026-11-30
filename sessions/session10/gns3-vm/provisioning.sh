@@ -50,8 +50,8 @@ sudo adduser --disabled-password --gecos '' --home /opt/gns3/ --shell /sbin/nolo
 sudo cp gns3.service.systemd /lib/systemd/system/gns3.service
 sudo chown root /lib/systemd/system/gns3.service
 
-# NOTE not starting gns3 service on boot, as it will be started by vagrant user
-# sudo systemctl enable gns3
+# NOTE not starting gns3 service on boot to get the i working BUT needs work
+sudo systemctl enable gns3
 
 # Run GNS3-GUI on startup
 sudo mkdir -p /home/vagrant/.config/autostart/
