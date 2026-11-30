@@ -49,7 +49,9 @@ sudo apt-get install -y gnome-terminal
 sudo adduser --disabled-password --gecos '' --home /opt/gns3/ --shell /sbin/nologin gns3
 sudo cp gns3.service.systemd /lib/systemd/system/gns3.service
 sudo chown root /lib/systemd/system/gns3.service
-sudo systemctl enable gns3
+
+# NOTE not starting gns3 service on boot, as it will be started by vagrant user
+# sudo systemctl enable gns3
 
 # Run GNS3-GUI on startup
 sudo mkdir -p /home/vagrant/.config/autostart/
@@ -101,4 +103,4 @@ sudo adduser xrdp ssl-cert
 sudo mv /home/vagrant/x11vnc.service /lib/systemd/system/x11vnc.service
 sudo systemctl enable x11vnc
 
-sudo systemctl reboot
+# sudo systemctl reboot # now done in vagrant file
