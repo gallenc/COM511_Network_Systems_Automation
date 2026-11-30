@@ -1,0 +1,20 @@
+<user-mapping>
+    <authorize
+        username="fri-rk"
+        password="g^Z8g4Y#bU4L">
+        <connection name="GNS3 (RDP)">
+            <protocol>rdp</protocol>
+            <param name="hostname">localhost</param>
+            <param name="port">3389</param>
+            <param name="username">vagrant</param>
+            <param name="password">vagrant</param>
+            <param name="security">any</param>
+            <param name="ignore-cert">true</param>
+        </connection>
+        <connection name="GNS3 (VNC)">
+            <protocol>vnc</protocol>
+            <param name="hostname">localhost</param>
+            <param name="port">5900</param>
+        </connection>
+    </authorize>
+</user-mapping>
